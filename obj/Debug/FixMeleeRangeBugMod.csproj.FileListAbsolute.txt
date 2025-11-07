@@ -1,0 +1,6 @@
+D:\steam\steamapps\common\Escape from Duckov\Duckov_Data\Mods\melee\FixMeleeRangeBugMod.dll
+D:\steam\steamapps\common\Escape from Duckov\Duckov_Data\Mods\melee\FixMeleeRangeBugMod.pdb
+D:\duck_mod\FixMeleeRangeBugMod\obj\Debug\FixMeleeRangeBugMod.csproj.AssemblyReference.cache
+D:\duck_mod\FixMeleeRangeBugMod\obj\Debug\FixMeleeRangeBugMod.csproj.CoreCompileInputs.cache
+D:\duck_mod\FixMeleeRangeBugMod\obj\Debug\FixMeleeRangeBugMod.dll
+D:\duck_mod\FixMeleeRangeBugMod\obj\Debug\FixMeleeRangeBugMod.pdb
